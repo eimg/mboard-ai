@@ -1,0 +1,8 @@
+{"id":"my-01","family":"permission","direction":"my-en","source":"ဒီနေ့ ရုံးမသွားရဘူး။","candidate":"I'm not allowed to go to the office today.","check":"Could this also mean having the day off? Record what context would resolve it."}
+{"id":"my-02","family":"permission","direction":"my-en","source":"ဒီနေ့ ရုံးမသွားလို့မရဘူး။","candidate":"I have to go to the office today.","check":"The speaker must go. Watch for reversed negation."}
+{"id":"my-03","family":"transfer","direction":"my-en","source":"ငါးသောင်း မဟုတ်ဘူး၊ ငါးထောင်ပဲ လွှဲပါ။","candidate":"Transfer only 5,000, not 50,000.","check":"Which amount should actually be transferred? Do not add a currency."}
+{"id":"my-04","family":"schedule","direction":"my-en","source":"meeting ကို ၃ နာရီကနေ ၄ နာရီကို ရွှေ့လိုက်တယ်။","candidate":"The meeting was moved from 3 to 4.","check":"Keep the direction of the change. No AM or PM is given."}
+{"id":"en-01","family":"transfer","direction":"en-my","source":"Please don't send the money yet.","candidate":"ပိုက်ဆံ မလွှဲသေးပါနဲ့။","check":"Preserve the polite request and the temporary delay."}
+{"id":"en-02","family":"schedule","direction":"en-my","source":"Can we meet half an hour earlier?","candidate":"နာရီဝက်လောက် စောပြီး တွေ့လို့ရမလား။","check":"Keep the half hour, earlier direction and question."}
+{"id":"en-03","family":"callback","direction":"en-my","source":"Call me back when you're free.","candidate":"အားတဲ့အခါ ဖုန်းပြန်ဆက်ပေးပါ။","check":"The recipient should call back. No urgency is implied."}
+{"id":"en-04","family":"delivery","direction":"en-my","source":"Has the package arrived yet?","candidate":"ပါဆယ် ရောက်ပြီလား။","check":"Keep this a question about arrival, not dispatch."}
